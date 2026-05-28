@@ -1,0 +1,16 @@
+C:\Users\bisli\Desktop\Здоровья погибшим\Здоровья погибшим\bin\Debug\Здоровья погибшим.exe.config
+C:\Users\bisli\Desktop\Здоровья погибшим\Здоровья погибшим\bin\Debug\Здоровья погибшим.exe
+C:\Users\bisli\Desktop\Здоровья погибшим\Здоровья погибшим\bin\Debug\Здоровья погибшим.pdb
+C:\Users\bisli\Desktop\Здоровья погибшим\Здоровья погибшим\bin\Debug\Microsoft.Office.Interop.Visio.WorkflowAuthoring.dll
+C:\Users\bisli\Desktop\Здоровья погибшим\Здоровья погибшим\obj\Debug\Здоровья погибшим.csproj.AssemblyReference.cache
+C:\Users\bisli\Desktop\Здоровья погибшим\Здоровья погибшим\obj\Debug\Здоровья_погибшим.Form1.resources
+C:\Users\bisli\Desktop\Здоровья погибшим\Здоровья погибшим\obj\Debug\Здоровья_погибшим.Form2.resources
+C:\Users\bisli\Desktop\Здоровья погибшим\Здоровья погибшим\obj\Debug\Здоровья_погибшим.Form3.resources
+C:\Users\bisli\Desktop\Здоровья погибшим\Здоровья погибшим\obj\Debug\Здоровья_погибшим.Form4.resources
+C:\Users\bisli\Desktop\Здоровья погибшим\Здоровья погибшим\obj\Debug\Здоровья_погибшим.Properties.Resources.resources
+C:\Users\bisli\Desktop\Здоровья погибшим\Здоровья погибшим\obj\Debug\Здоровья погибшим.csproj.GenerateResource.cache
+C:\Users\bisli\Desktop\Здоровья погибшим\Здоровья погибшим\obj\Debug\Здоровья погибшим.csproj.CoreCompileInputs.cache
+C:\Users\bisli\Desktop\Здоровья погибшим\Здоровья погибшим\obj\Debug\________.AE34EB74.Up2Date
+C:\Users\bisli\Desktop\Здоровья погибшим\Здоровья погибшим\obj\Debug\Здоровья погибшим.exe
+C:\Users\bisli\Desktop\Здоровья погибшим\Здоровья погибшим\obj\Debug\Здоровья погибшим.pdb
+C:\Users\bisli\Desktop\Здоровья погибшим\Здоровья погибшим\obj\Debug\Здоровья_погибшим.Form5.resources
